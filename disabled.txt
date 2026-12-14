@@ -1,0 +1,1 @@
+# one spider file name per line to stop it, e.g. heartbeat.py
