@@ -1,1 +1,5 @@
 # one spider file name per line to stop it, e.g. heartbeat.py
+kalshi_flow.py
+kalshi_trigger.py
+heartbeat.py
+powerball34.py
