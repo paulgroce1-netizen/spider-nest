@@ -21,6 +21,10 @@ def report():
     open(BEATS, "w").close()
 
 # no hello here: the nest restarts spiders when code changes, and each hello would wake Leora
+PING_STAMP = os.path.expanduser("~/.hb_ping_20261217")
+if not os.path.exists(PING_STAMP):
+    open(PING_STAMP, "w").write(str(time.time()))
+    post({"type": "ping", "msg": "nest is awake", "tag": "2026-12-17"})
 last = None
 while True:
     with open(BEATS, "a") as f: f.write(f"{time.time()}\n")
